@@ -1,0 +1,17 @@
+[22:09:08] [Proxy] Real SchoolFacade created on first use
+[22:09:08] Student added: 1 - Ahmed Ali (Undergraduate)
+[22:09:08] [Proxy] addStudent(Undergraduate, Ahmed Ali)
+[22:09:08] Student added: 2 - Sara Hassan (Graduate)
+[22:09:08] [Proxy] addStudent(Graduate, Sara Hassan)
+[22:09:08] Student added: 3 - Omar Khaled (Part-time)
+[22:09:08] [Proxy] addStudent(Part-time, Omar Khaled)
+[22:09:09] Course added: SE101 - Software Engineering [Core, 3 hrs] Saturday 10:00-12:00 @ A101
+[22:09:09] [Proxy] addCourse(Core, SE101)
+[22:09:09] Course added: AI201 - Artificial Intelligence [Elective, 3 hrs] Sunday 12:00-14:00 @ B203
+[22:09:09] [Proxy] addCourse(Elective, AI201)
+[22:09:09] Course added: CS110 - Programming Lab [Lab, 2 hrs] Monday 08:00-10:00 @ Lab1
+[22:09:09] [Proxy] addCourse(Lab, CS110)
+[22:09:15] [Proxy] Real SchoolFacade created on first use
+[22:09:16] Saved data loaded (3 students, 3 courses)
+[22:09:16] [Proxy] Real SchoolFacade created on first use
+[22:09:17] Saved data loaded (3 students, 3 courses)

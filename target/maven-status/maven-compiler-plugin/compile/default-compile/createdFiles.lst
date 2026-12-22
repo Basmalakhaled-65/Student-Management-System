@@ -1,0 +1,9 @@
+studentmanagement\singletons\Logger.class
+studentmanagement\ui\MainFrame$3.class
+studentmanagement\ui\MainFrame.class
+studentmanagement\strategies\LabGradingStrategy.class
+studentmanagement\strategies\StandardGradingStrategy.class
+studentmanagement\ui\MainFrame$2.class
+studentmanagement\strategies\GraduateGradingStrategy.class
+studentmanagement\ui\MainFrame$1.class
+studentmanagement\proxy\SchoolFacadeProxy.class
